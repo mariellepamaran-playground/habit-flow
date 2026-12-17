@@ -1,4 +1,5 @@
 {
+  "homepage": "https://mariellepamaran-playground.github.io/",
   "name": "habit-flow",
   "private": true,
   "version": "0.0.0",
@@ -45,6 +46,5 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.75.0",
     "vite": "^8.4.3"
-  },
-  "homepage": "https://mariellepamaran-playground.github.io/habit-flow"
+  }
 }
