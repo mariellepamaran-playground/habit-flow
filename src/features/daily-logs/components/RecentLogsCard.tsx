@@ -7,7 +7,7 @@ export const RecentLogsCard = () => {
       <CardHeader className="text-left">
         <CardTitle>Recent Daily Logs</CardTitle>
       </CardHeader>
-      <CardContent>
+      <CardContent className="h-[220px] overflow-y-auto">
         <DailyLogItem />
       </CardContent>
     </Card>
