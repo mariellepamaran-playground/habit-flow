@@ -9,8 +9,8 @@ export function CalendarCard() {
   const [selected, setSelected] = React.useState<Date>();
 
   return (
-    <Card className="mx-auto w-fit p-0">
-      <CardContent className="p-0">
+    <Card className="p-0">
+      <CardContent className="mx-auto p-0">
         <Calendar
           mode="single"
           selected={selected}
@@ -46,6 +46,7 @@ export function CalendarCard() {
                   {!modifiers.outside && (
                     <Badge variant="ghost" className="size-2 rounded-full p-0">
                       <span
+                        data-theme-hover="none"
                         data-theme={isTodayOrAfter && randomMood}
                         className={`size-full rounded-full bg-(--calendar-dot)`}
                       />
