@@ -11,7 +11,12 @@ const DUMMY_HABITS = [
 export const DailyHabits = () => {
   return (
     <section id="daily-habits" className="flex flex-col gap-2">
-      <h5>Daily Habits</h5>
+      <div className="flex">
+        <h5>Daily Habits</h5>
+        <span className="ml-auto inline-flex items-center justify-center px-2 py-[1.5px] text-gray-700 bg-gray-100 rounded-full font-medium">
+          🔥 5 day streak
+        </span>
+      </div>
       <FieldGroup className="mx-auto gap-3">
         {DUMMY_HABITS.map((item, i) => (
           <Field orientation="horizontal">
