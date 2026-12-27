@@ -1,11 +1,11 @@
 import "./App.css";
-import { CalendarCustomDays } from "./components/Calendar";
+import { CalendarCard } from "./features/calendar/components/CalendarCard";
 
 function App() {
   return (
     <>
       <section id="center">
-        <CalendarCustomDays />
+        <CalendarCard />
       </section>
 
       <div className="ticks"></div>

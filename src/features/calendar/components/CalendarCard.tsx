@@ -1,19 +1,12 @@
 "use client";
 
 import * as React from "react";
-// import { addDays } from "date-fns";
-// import { type DateRange } from "react-day-picker";
-
 import { Calendar, CalendarDayButton } from "@/components/ui/calendar";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
-export function CalendarCustomDays() {
+export function CalendarCard() {
   const [selected, setSelected] = React.useState<Date>();
-  // const [range, setRange] = React.useState<DateRange | undefined>({
-  //   from: new Date(new Date().getFullYear(), 11, 8),
-  //   to: addDays(new Date(new Date().getFullYear(), 11, 8), 10),
-  // });
 
   return (
     <Card className="mx-auto w-fit p-0">
