@@ -5,10 +5,10 @@ import {
   ItemGroup,
   ItemTitle,
 } from "@/components/ui/item";
-import { getMoodByTheme, MOODS, type MoodTheme } from "@/constants/moods";
+import { getMoodByTheme, type MoodTheme } from "@/constants/moods";
 import { format } from "date-fns";
 
-const music = [
+const dummy = [
   {
     id: 1,
     date: new Date(),
@@ -37,13 +37,20 @@ const music = [
     mood: "great",
     habits: 4,
   },
+  {
+    id: 5,
+    date: new Date(),
+    notes: "Was not able to do anything.",
+    mood: "rough",
+    habits: 0,
+  },
 ];
 
 export const DailyLogItem = () => {
   return (
     <div className="w-full min-w-0">
       <ItemGroup className="w-full min-w-0 gap-1">
-        {music.map((item) => (
+        {dummy.map((item) => (
           <Item
             key={item.id}
             variant="outline"
@@ -55,7 +62,12 @@ export const DailyLogItem = () => {
                 <ItemContent className="w-full min-w-0">
                   <ItemTitle className="flex w-full min-w-0 items-center gap-2">
                     <span className="shrink-0">
-                      {format(item.date, "LLL d")}
+                      {format(
+                        new Date(
+                          new Date().setDate(item.date.getDate() - item.id)
+                        ),
+                        "LLL d"
+                      )}
                     </span>
                     <div
                       data-theme={item.mood}
@@ -69,7 +81,6 @@ export const DailyLogItem = () => {
                     </ItemDescription>
                   </ItemTitle>
                   <ItemDescription className="min-w-0 truncate">
-                    {item.notes}
                     {item.notes}
                   </ItemDescription>
                 </ItemContent>
