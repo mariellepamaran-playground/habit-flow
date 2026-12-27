@@ -13,19 +13,17 @@ import { NotesInput } from "./NotesInput";
 
 export const CheckInCard = () => {
   return (
-    <Card>
+    <Card className="h-full">
       <CardHeader className="text-left">
         <CardTitle className="text-lg font-bold">Today's Check-In</CardTitle>
         <CardDescription>{format(new Date(), "EEEE, LLLL d")}</CardDescription>
       </CardHeader>
-      <CardContent className="flex flex-col text-left gap-6">
+      <CardContent className="flex flex-col text-left gap-6 h-full">
         <MoodSelector />
         <DailyHabits />
         <NotesInput />
 
-        <section id="optional">
-          <Button>Save Today's Entry</Button>
-        </section>
+        <Button className="w-fit">Save Today's Entry</Button>
       </CardContent>
     </Card>
   );
