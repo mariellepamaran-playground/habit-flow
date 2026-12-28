@@ -131,50 +131,94 @@
 
 /* Great - Soft Mint Green */
 [data-theme="great"] {
-  --bg-surface: #DDF8E8;
-  --text-on-surface: #244B36;
-  --brand-primary: #38B879;
-  --text-on-primary: #FFFFFF;
-  --border-subtle: #B8E9CC;
-  --calendar-dot: #36B879;
+  --bg-surface: #ddf8e8;
+  --text-on-surface: #244b36;
+  --brand-primary: #38b879;
+  --text-on-primary: #ffffff;
+  --border-subtle: #b8e9cc;
+  --calendar-dot: #36b879;
 }
 
 /* Good - Soft Aqua */
 [data-theme="good"] {
-  --bg-surface: #D9F5F0;
-  --text-on-surface: #24534D;
-  --brand-primary: #38BBA9;
-  --text-on-primary: #FFFFFF;
-  --border-subtle: #B5E8DF;
-  --calendar-dot: #36BBA9;
+  --bg-surface: #d9f5f0;
+  --text-on-surface: #24534d;
+  --brand-primary: #38bba9;
+  --text-on-primary: #ffffff;
+  --border-subtle: #b5e8df;
+  --calendar-dot: #36bba9;
 }
 
 /* Okay - Soft Yellow */
 [data-theme="okay"] {
-  --bg-surface: #FFF4C7;
-  --text-on-surface: #66501D;
-  --brand-primary: #E6B83F;
-  --text-on-primary: #49360E;
-  --border-subtle: #F1DEA0;
-  --calendar-dot: #E5B83F;
+  --bg-surface: #fff4c7;
+  --text-on-surface: #66501d;
+  --brand-primary: #e6b83f;
+  --text-on-primary: #49360e;
+  --border-subtle: #f1dea0;
+  --calendar-dot: #e5b83f;
 }
 
 /* Low - Soft Peach */
 [data-theme="low"] {
-  --bg-surface: #FFEBD5;
-  --text-on-surface: #704B29;
-  --brand-primary: #E9A45D;
-  --text-on-primary: #FFFFFF;
-  --border-subtle: #F3D2AD;
-  --calendar-dot: #E9A45D;
+  --bg-surface: #ffebd5;
+  --text-on-surface: #704b29;
+  --brand-primary: #e9a45d;
+  --text-on-primary: #ffffff;
+  --border-subtle: #f3d2ad;
+  --calendar-dot: #e9a45d;
 }
 
 /* Rough - Soft Rose */
 [data-theme="rough"] {
-  --bg-surface: #FCE2E3;
-  --text-on-surface: #713B40;
-  --brand-primary: #E78389;
-  --text-on-primary: #FFFFFF;
-  --border-subtle: #F2C4C7;
-  --calendar-dot: #E78389;
+  --bg-surface: #fce2e3;
+  --text-on-surface: #713b40;
+  --brand-primary: #e78389;
+  --text-on-primary: #ffffff;
+  --border-subtle: #f2c4c7;
+  --calendar-dot: #e78389;
+}
+
+body {
+  background-color: oklab(0.92 0.001124 -0.003839 / 0.2);
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1 {
+  @apply text-xl font-bold;
+}
+
+h2 {
+  @apply text-lg font-bold;
+}
+
+h3 {
+  @apply text-base font-semibold;
+}
+
+h4 {
+  @apply text-sm font-semibold;
+}
+
+h5 {
+  @apply text-[0.8125rem] font-semibold;
+}
+
+Button:not(:disabled) {
+  @apply cursor-pointer;
+}
+
+[data-theme]:not([data-theme-hover="none"]):hover,
+[data-theme].selected {
+  @apply shadow-md border-[1.5px] border-(--brand-primary) bg-(--bg-surface);
 }

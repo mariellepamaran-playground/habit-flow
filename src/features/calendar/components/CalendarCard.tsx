@@ -1,23 +1,16 @@
 "use client";
 
 import * as React from "react";
-// import { addDays } from "date-fns";
-// import { type DateRange } from "react-day-picker";
-
 import { Calendar, CalendarDayButton } from "@/components/ui/calendar";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
-export function CalendarCustomDays() {
+export function CalendarCard() {
   const [selected, setSelected] = React.useState<Date>();
-  // const [range, setRange] = React.useState<DateRange | undefined>({
-  //   from: new Date(new Date().getFullYear(), 11, 8),
-  //   to: addDays(new Date(new Date().getFullYear(), 11, 8), 10),
-  // });
 
   return (
-    <Card className="mx-auto w-fit p-0">
-      <CardContent className="p-0">
+    <Card className="p-0">
+      <CardContent className="mx-auto p-0">
         <Calendar
           mode="single"
           selected={selected}
@@ -53,6 +46,7 @@ export function CalendarCustomDays() {
                   {!modifiers.outside && (
                     <Badge variant="ghost" className="size-2 rounded-full p-0">
                       <span
+                        data-theme-hover="none"
                         data-theme={isTodayOrAfter && randomMood}
                         className={`size-full rounded-full bg-(--calendar-dot)`}
                       />
